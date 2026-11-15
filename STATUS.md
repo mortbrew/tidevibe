@@ -2,6 +2,7 @@
 
 ## Done
 
+- Added vision.md (purpose, scope, and Captain decision hold).
 - Fork of loyalpartner/selfsync is the tidevibe sync server (Rust, Docker, SQLite).
 - Agent notes, status, ignore rules, and a Cloud Agent install step are in the repo.
 

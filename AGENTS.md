@@ -56,6 +56,7 @@ Identity is `(email, browser_kind)`. Chromium and Edge are separate user rows. S
 
 ## Project rules
 
+- Check vision.md before deciding a change; escalate anything it doesn't clearly cover (Captain decision hold).
 - Git work stays on `dev`. Do not push to `main` or merge into it. At most one open pull request, and only `dev` → `main`, left unmerged until a person merges it. Never force-push.
 - No drive-by refactors. Change only what the task needs.
 - Run tests relevant to the files you touched, then a short pass/fail line.
